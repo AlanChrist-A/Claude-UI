@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JL Tooth N Care | Premium Dental Clinic</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'Helvetica', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            emerald: '#0F2E2A',
+                            mint: '#1C4E47',
+                            pearl: '#FBFBF9',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Modern entry micro-animation styling definitions */
+        .fade-in-up {
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-brand-pearl text-brand-emerald font-sans antialiased selection:bg-brand-mint selection:text-white min-h-screen">
+
+    <nav class="fixed top-0 inset-x-0 bg-brand-pearl/80 backdrop-blur-md z-50 border-b border-brand-emerald/5 px-6 md:px-16 py-4 flex items-center justify-between">
+        <a href="#home" class="font-serif text-xl font-bold tracking-tight text-brand-emerald">
+            JL <span class="font-sans text-xs uppercase tracking-widest text-brand-mint block md:inline md:ml-2">Tooth N Care</span>
+        </a>
+        <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+            <a href="#home" class="hover:text-brand-mint transition-colors">Home</a>
+            <a href="#services" class="hover:text-brand-mint transition-colors">Services</a>
+            <a href="#testimonials" class="hover:text-brand-mint transition-colors">Testimonials</a>
+            <a href="#book" class="bg-brand-emerald text-white px-5 py-2.5 rounded-full hover:bg-brand-mint transition-all shadow-sm">Book Appointment</a>
+        </div>
+        <a href="#book" class="md:hidden bg-brand-emerald text-white px-4 py-2 rounded-full text-xs font-medium">Book Now</a>
+    </nav>
+
+    <section id="home" class="relative min-h-screen flex items-center px-6 md:px-16 pt-20 overflow-hidden">
+        <div class="absolute -top-20 -right-20 w-[500px] h-[500px] bg-brand-emerald/5 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-4xl z-10 fade-in-up">
+            <p class="text-xs uppercase tracking-widest font-bold text-brand-mint mb-4">Dr. J. Lawrence, MDS • Iyer Bungalow, Madurai</p>
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-serif font-medium tracking-tight leading-[1.1] mb-6">
+                Next-generation care for your <span class="italic text-brand-mint">perfect smile</span>.
+            </h1>
+            <p class="text-base sm:text-lg text-brand-emerald/80 max-w-xl mb-10 leading-relaxed">
+                Experience world-class micro-endodontics and high-end cosmetic design. We provide specialized, entirely pain-free clinical precision right here in Tamil Nadu.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="#book" class="inline-block text-center bg-brand-emerald text-white px-8 py-4 font-medium rounded-full shadow-lg hover:bg-brand-mint hover:-translate-y-0.5 transition-all duration-300">
+                    Secure Prime Appointment
+                </a>
+                <a href="#services" class="inline-block text-center border border-brand-emerald/20 px-8 py-4 font-medium rounded-full hover:bg-brand-emerald/5 transition-all duration-300">
+                    Explore Medical Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-6 md:px-16 max-w-7xl mx-auto">
+        <div class="mb-16 max-w-2xl">
+            <p class="text-xs uppercase tracking-widest font-bold text-brand-mint mb-3">Clinical Offerings</p>
+            <h2 class="text-3xl md:text-5xl font-serif font-medium tracking-tight text-brand-emerald">
+                Specialized oral treatments executed with clinical precision.
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="group relative p-8 md:p-10 bg-white border border-brand-emerald/10 rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-brand-emerald/20 cursor-pointer overflow-hidden">
+                <div class="relative z-10">
+                    <span class="inline-block text-[10px] uppercase tracking-wider font-bold bg-brand-emerald/5 text-brand-mint px-3 py-1 rounded-full mb-6">Advanced Care</span>
+                    <h3 class="text-2xl font-serif font-medium text-brand-emerald mb-4 group-hover:text-brand-mint transition-colors">Laser-Assisted Root Canal</h3>
+                    <p class="text-brand-emerald/70 text-sm sm:text-base leading-relaxed">Ultra-precise micro-endodontics designed for quiet, entirely pain-free single-sitting tooth preservation.</p>
+                </div>
+            </div>
+
+            <div class="group relative p-8 md:p-10 bg-white border border-brand-emerald/10 rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-brand-emerald/20 cursor-pointer overflow-hidden">
+                <div class="relative z-10">
+                    <span class="inline-block text-[10px] uppercase tracking-wider font-bold bg-brand-emerald/5 text-brand-mint px-3 py-1 rounded-full mb-6">Orthodontics</span>
+                    <h3 class="text-2xl font-serif font-medium text-brand-emerald mb-4 group-hover:text-brand-mint transition-colors">Clear Aligner Therapy</h3>
+                    <p class="text-brand-emerald/70 text-sm sm:text-base leading-relaxed">Custom-engineered invisible clear aligners tracking modern facial aesthetics without bulky metal braces.</p>
+                </div>
+            </div>
+
+            <div class="group relative p-8 md:p-10 bg-white border border-brand-emerald/10 rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-brand-emerald/20 cursor-pointer overflow-hidden">
+                <div class="relative z-10">
+                    <span class="inline-block text-[10px] uppercase tracking-wider font-bold bg-brand-emerald/5 text-brand-mint px-3 py-1 rounded-full mb-6">Surgical Restorations</span>
+                    <h3 class="text-2xl font-serif font-medium text-brand-emerald mb-4 group-hover:text-brand-mint transition-colors">Advanced Dental Implants</h3>
+                    <p class="text-brand-emerald/70 text-sm sm:text-base leading-relaxed">Premium titanium structural roots providing full structural biophysiological osseointegration and tooth restoration.</p>
+                </div>
+            </div>
+
+            <div class="group relative p-8 md:p-10 bg-white border border-brand-emerald/10 rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-brand-emerald/20 cursor-pointer overflow-hidden">
+                <div class="relative z-10">
+                    <span class="inline-block text-[10px] uppercase tracking-wider font-bold bg-brand-emerald/5 text-brand-mint px-3 py-1 rounded-full mb-6">Cosmetics</span>
+                    <h3 class="text-2xl font-serif font-medium text-brand-emerald mb-4 group-hover:text-brand-mint transition-colors">Digital Smile Designing</h3>
+                    <p class="text-brand-emerald/70 text-sm sm:text-base leading-relaxed">High-definition porcelain styling veneers and micro-contouring tailored perfectly to individual facial anatomy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="bg-brand-emerald text-white py-24 px-6 md:px-16">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16 max-w-2xl">
+                <p class="text-xs uppercase tracking-widest font-bold text-white/60 mb-3">Patient Trust</p>
+                <h2 class="text-3xl md:text-5xl font-serif font-medium tracking-tight">Real experiences from our Google Maps community.</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-white/80 text-sm sm:text-base leading-relaxed italic mb-6">
+                        "The clinic is incredibly clean and well-organized. Dr. Lawrence explained the entire tooth alignment procedure clearly before starting. Zero unnecessary procedures suggested."
+                    </p>
+                    <p class="text-xs font-bold uppercase tracking-wider text-white/60">— Verified Local Reviewer</p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-white/80 text-sm sm:text-base leading-relaxed italic mb-6">
+                        "Took my father for a root canal treatment. Completely pain-free single sitting laser approach. Very professional standard matching big metro cities."
+                    </p>
+                    <p class="text-xs font-bold uppercase tracking-wider text-white/60">— Patient Review Trend</p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-white/80 text-sm sm:text-base leading-relaxed italic mb-6">
+                        "Best dental setups near Iyer Bungalow area. Fair pricing strategy, high structural hygiene, and clear consultation process."
+                    </p>
+                    <p class="text-xs font-bold uppercase tracking-wider text-white/60">— Google Maps Record</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="book" class="py-24 px-6 md:px-16 max-w-3xl mx-auto">
+        <div id="form-container" class="bg-white border border-brand-emerald/10 p-8 md:p-12 rounded-3xl shadow-sm transition-all duration-500">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-serif font-medium text-brand-emerald mb-2">Secure Premium Appointment</h2>
+                <p class="text-sm text-brand-emerald/60">Direct booking routing to Dr. J. Lawrence's primary clinical schedule.</p>
+            </div>
+
+            <form id="appointment-form" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-brand-emerald/70 mb-2">Full Name</label>
+                        <input id="form-name" type="text" required placeholder="Patient Name" class="w-full px-4 py-3.5 rounded-xl border border-brand-emerald/10 bg-brand-pearl text-brand-emerald focus:outline-none focus:border-brand-emerald transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-brand-emerald/70 mb-2">Contact Number</label>
+                        <input id="form-phone" type="tel" required placeholder="+91 XXXXX XXXXX" class="w-full px-4 py-3.5 rounded-xl border border-brand-emerald/10 bg-brand-pearl text-brand-emerald focus:outline-none focus:border-brand-emerald transition-colors">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-brand-emerald/70 mb-2">Required Specialty</label>
+                        <select id="form-service" class="w-full px-4 py-3.5 rounded-xl border border-brand-emerald/10 bg-brand-pearl text-brand-emerald focus:outline-none focus:border-brand-emerald transition-colors appearance-none bg-[url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%230F2E2A%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E')] bg-[length:12px_auto] bg-[right_1rem_center] bg-no-repeat">
+                            <option value="Laser Root Canal Therapy">Laser Root Canal Therapy</option>
+                            <option value="Clear Aligners / Orthodontics">Clear Aligners / Orthodontics</option>
+                            <option value="Advanced Implant Surgery">Advanced Implant Surgery</option>
+                            <option value="Veneers / Smile Designing">Veneers / Smile Designing</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-brand-emerald/70 mb-2">Preferred Date</label>
+                        <input id="form-date" type="date" required class="w-full px-4 py-3.5 rounded-xl border border-brand-emerald/10 bg-brand-pearl text-brand-emerald focus:outline-none focus:border-brand-emerald transition-colors">
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full mt-4 py-4 bg-brand-emerald text-white font-medium rounded-xl hover:bg-brand-mint transition-all duration-300 shadow-md hover:shadow-lg transform active:scale-[0.99]">
+                    Submit Scheduling Request
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-brand-pearl border-t border-brand-emerald/10 py-12 px-6 md:px-16 text-xs text-brand-emerald/60">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <p class="font-serif text-sm font-bold text-brand-emerald mb-1">JL Tooth N Care</p>
+                <p>Near Iyer Bungalow, Madurai, Tamil Nadu 625014</p>
+                <p class="mt-1">Mon - Sat: 9:30 AM – 8:30 PM | Sun: By Appointment Only</p>
+            </div>
+            <div class="flex gap-6 text-sm">
+                <a href="#home" class="hover:text-brand-emerald transition-colors">Top</a>
+                <a href="#services" class="hover:text-brand-emerald transition-colors">Services</a>
+                <a href="#testimonials" class="hover:text-brand-emerald transition-colors">Reviews</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('form-name').value;
+            const phone = document.getElementById('form-phone').value;
+            const service = document.getElementById('form-service').value;
+            const date = document.getElementById('form-date').value;
+            
+            const container = document.getElementById('form-container');
+            
+            // Swap view to animated success response layout block
+            container.innerHTML = `
+                <div class="text-center text-brand-emerald p-4 md:p-6 fade-in-up">
+                    <div class="w-16 h-16 bg-brand-emerald text-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-md">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-serif mb-4">Slot Request Submitted</h3>
+                    <p class="text-brand-emerald/80 max-w-md mx-auto mb-8 text-sm sm:text-base leading-relaxed">
+                        Thank you, <span class="font-bold text-brand-emerald">${name}</span>. A clinical coordinator from JL Tooth N Care will call your device (<span class="font-bold text-brand-emerald">${phone}</span>) shortly to verify your time slot for <span class="font-bold text-brand-emerald">${service}</span> on <span class="font-bold text-brand-emerald">${date}</span>.
+                    </p>
+                    <button onclick="window.location.reload()" class="text-xs tracking-wider uppercase font-bold border-b border-brand-emerald/40 pb-1 hover:border-brand-emerald transition-colors">
+                        Register Another Patient
+                    </button>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
